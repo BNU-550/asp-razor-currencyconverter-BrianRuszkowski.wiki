@@ -41,7 +41,9 @@ Explain the difference between client-side code and server-side code.
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-[INSERT ANSWER HERE]
+Answer:
+
+A database is storage and display information in a web application for example Registration websites and Discussion forums these are examples of some web applications that require database information. Databased applications are used to sort, search, filter and display information upon request from the user. Databases can also contain code to perform mathematical and statistical calculations on the data to support queries submitted from web browsers
 
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
