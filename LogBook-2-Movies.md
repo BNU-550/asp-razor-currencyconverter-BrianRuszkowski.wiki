@@ -18,9 +18,17 @@ Screenshot your code and working UI where appropriate
 
 https://github.com/BNU-550/asp-razor-movies-BrianRuszkowski/tree/master
 
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Adding%20movie.jpg)
 
- 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Edit%20Movie.jpg)
+
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Movie%20Info.jpg)
+
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Delete%20Movie.jpg)
+
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/List%20of%20Movies.jpg)
+
+
 ## Task 2 MVC Movies (8 Marks)
 
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
