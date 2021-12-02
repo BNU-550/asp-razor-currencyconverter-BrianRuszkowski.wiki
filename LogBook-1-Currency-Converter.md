@@ -20,7 +20,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]*
 
-https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Name%20and%20Email.png
+https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Code%201.png?raw=true
 
 ## Question 3 (2 marks)
 
