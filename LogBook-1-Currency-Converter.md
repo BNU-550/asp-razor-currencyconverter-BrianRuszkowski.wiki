@@ -36,6 +36,12 @@ https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/mast
 
 Explain the difference between client-side code and server-side code.
 
+Answer:
+
+Client side code is often visible to users, This is more likely intentional rather than not showing code to the user might give the user more interactivity or a better understanding of web development environment and could be a learning cause. It does not show any security data the main examples of client side code can often be seen in HTML, CSS and JavaScript.
+
+Server side code is not visible to the users as this is the portion of the code that is not meant to be seen by the users or is irrelevant to the user and does not need to see it. There any many types of server side codes it can range anywhere from creating a website to creating a game. For example if a user is on a website the user does not need to have any input in the code it self. As from a security reason it can sometimes be unwise to show the code as it might affect the website security. Server side code is often used on PHP, Python and java.
+
 [INSERT ANSWER HERE]
 
 ## Question 4 (2 marks)
@@ -47,5 +53,3 @@ A database is storage and display information in a web application for example R
 
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
-
-[INSERT ANSWER HERE]
