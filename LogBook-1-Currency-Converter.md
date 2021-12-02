@@ -11,11 +11,11 @@ is entered.
 
 https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/tree/master
 
-https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Name%20and%20Email.png
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Name%20and%20Email.png)
 
-https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Requirment.png
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Requirment.png)
 
-https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Registered.png
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Registered.png)
 
 
 ## Task 2 (4 marks)
@@ -24,13 +24,13 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Pages/CurrencyConverter.cshtml
 
-https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Code%201.png
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Code%201.png)
 
-https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Code%202.png
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Code%202.png)
 
-https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter.jpg
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter.jpg)
 
-https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Value.jpg
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Value.jpg)
 
 ## Question 3 (2 marks)
 
