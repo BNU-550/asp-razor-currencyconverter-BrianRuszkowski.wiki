@@ -46,6 +46,8 @@ Screenshot your code and working UI where appropriate
 
 https://github.com/BNU-550/asp-mvc-movies-BrianRuszkowski/tree/master
 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/MVC%20Movies.png)
+
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/MVC%20Movies%20Create.jpg)
 
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/MVC%20Movies%20Details.jpg)
@@ -53,6 +55,8 @@ https://github.com/BNU-550/asp-mvc-movies-BrianRuszkowski/tree/master
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/MVC%20Movies%20Edit.jpg)
 
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/MVC%20Movies%20Delete.jpg)
+
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/MVC%20Movies%20List.jpg)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
