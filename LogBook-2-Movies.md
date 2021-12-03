@@ -76,7 +76,7 @@ Screenshot your code and working UI where appropriate
 
 https://github.com/BNU-550/asp-razor-contoso-BrianRuszkowski/tree/master
 
-https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/ASP%20Contoso%20Uni.png
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/ASP%20Contoso%20Uni.png)
 
 ## Task 4 MVC Contoso (10 marks)
 
