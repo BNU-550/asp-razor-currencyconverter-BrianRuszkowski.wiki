@@ -21,6 +21,10 @@ their enrolled course details on the one page/view
 
 Explain what over posting is and how to protect against it.
 
+Answer:
+
+Over posting is also known as an attack on websites. To protect against over posting the Bind attribute is a good way to to protect against over posting.
+
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
