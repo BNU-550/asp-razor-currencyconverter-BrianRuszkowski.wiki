@@ -30,10 +30,14 @@ Push: Pushing is a process where you can save any changes that you have done to 
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[INSERT ANSWER HERE]
+Answer:
+
+Code minification is the process of removing all unnecessary characters from the source code, without it having any impact on functionality of the code. This is useful as it keeps the workspace clean, tidy and less confusing. This is appreciated by all programmers as this will show that you know what you are doing and you can make the code less cramped up
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
+
+Answer: Bootstrap is a collection of codes that are useful for writing in HTML, C# or Java. Bootstrap is a 12 columns across a page these columns that create a grid system can be used as a singular or as a grouped entity.
 
 [INSERT ANSWER HERE]
 
@@ -50,7 +54,9 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+Answer:
+
+The question mark is another way of an if else statement but this method is making the code more compact.
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
