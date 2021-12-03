@@ -118,4 +118,6 @@ Research the following concepts and explain in your own words what they are and 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+Answer:
+
+Code First
